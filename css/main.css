@@ -128,7 +128,7 @@ ul.dash li::before {
   text-decoration: none;
 }
 
-.title:hover {
+a.title:hover {
   color: var(--title);
   text-decoration: underline;
 }
